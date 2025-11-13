@@ -1,0 +1,8 @@
+{
+  "name": "Personal Note Manager",
+  "description": "An all-in-one personal note management application to save notes, links, videos, photos, voice notes, and to-do lists with local storage persistence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
